@@ -10,7 +10,11 @@ We took the course's 200-pair pool, built every possible swap (228,262 of them) 
 
 ## Results
 
-One match run, compared with the plan that gets the most expected transplants:
+Every rule we tested, on one match run. Fair-share matching is the orange bar.
+
+![Expected transplants for all 200 patients, for highly sensitized patients and for urgent patients under each matching rule](output/figures/fig2_benchmarks.png)
+
+Fair-share matching next to the plan that gets the most expected transplants:
 
 | | Most expected transplants | Fair-share matching | Change |
 |---|---|---|---|
