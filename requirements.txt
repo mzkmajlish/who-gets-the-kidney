@@ -1,0 +1,7 @@
+# Python 3.10 or newer (the results were produced with Python 3.12)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11        # HiGHS solver, used when Gurobi is not available
+openpyxl>=3.1      # reads the .xlsx dataset
+matplotlib>=3.8    # figures
+gurobipy>=11.0     # recommended; the model needs a licence that covers 228,262 variables (free academic licence)

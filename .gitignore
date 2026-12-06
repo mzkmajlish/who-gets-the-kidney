@@ -1,0 +1,10 @@
+# Course dataset (not ours to redistribute)
+data/*.xlsx
+data/*.csv
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Solver licences and OS files
+*.lic
+.DS_Store

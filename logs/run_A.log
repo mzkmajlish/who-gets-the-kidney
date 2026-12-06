@@ -1,0 +1,75 @@
+[    1.6s] pool: 200 pairs, 17,373 arcs, 4,137 two-way + 224,125 three-way cycles
+[    2.6s] graph done
+[   12.4s]  reference optima: E*=61.219  I_H=4.050  I_U=23.711
+[   68.0s]  naive_max_cardinality    E= 30.05 EH= 1.77 EU= 7.09 Q= 83.8 planned=137 sim[22,38]
+[   68.0s]  greedy                   E= 54.76 EH= 1.61 EU=12.59 Q= 55.3 planned=129 sim[46,63]
+[   68.0s]  efficiency_two_way_only  E= 57.41 EH= 1.74 EU=11.91 Q= 61.8 planned=124 sim[50,64]
+[   68.0s]  efficiency               E= 61.22 EH= 1.64 EU=12.90 Q= 61.6 planned=134 sim[53,69]
+[   68.0s]  equity                   E= 58.43 EH= 1.62 EU=12.14 Q= 76.7 planned=132 sim[50,67]
+[   68.0s]  points_cbs               E= 60.76 EH= 1.73 EU=13.24 Q= 58.4 planned=133 sim[53,69]
+[   68.0s]  points_optn              E= 60.80 EH= 1.70 EU=12.90 Q= 55.6 planned=134 sim[53,69]
+[   68.0s]  points_ours_only         E= 60.12 EH= 1.73 EU=17.31 Q= 68.6 planned=133 sim[52,68]
+[   68.0s]  strict_priority          E= 23.10 EH= 4.05 EU=10.67 Q= 56.9 planned=121 sim[16,31]
+[   68.0s]  proposed                 E= 58.70 EH= 2.27 EU=16.77 Q= 67.6 planned=132 sim[51,67]
+[   68.0s]  proposed theta*=0.6237 floors H=2.273 U=13.310
+[   68.3s] bench done
+[   85.8s] delta 0.000: theta=0.406 E=61.22 EH=1.64 EU=12.96 Q=61.4
+[  105.3s] delta 0.010: theta=0.483 E=60.61 EH=1.76 EU=16.09 Q=66.7
+[  129.7s] delta 0.020: theta=0.532 E=60.00 EH=1.94 EU=16.88 Q=67.6
+[  147.5s] delta 0.030: theta=0.575 E=59.38 EH=2.10 EU=16.71 Q=67.1
+[  165.5s] delta 0.050: theta=0.624 E=58.70 EH=2.27 EU=16.77 Q=67.6
+[  181.4s] delta 0.075: theta=0.670 E=57.90 EH=2.44 EU=16.97 Q=68.1
+[  197.2s] delta 0.100: theta=0.712 E=56.95 EH=2.59 EU=16.51 Q=68.0
+[  214.1s] delta 0.150: theta=0.784 E=54.64 EH=2.86 EU=17.30 Q=65.6
+[  230.7s] delta 0.200: theta=0.829 E=53.16 EH=3.02 EU=17.70 Q=64.5
+[  230.8s] delta done
+[  247.4s] retain 0.00: E=60.12 EH=1.73 EU=17.31 Q=68.6
+[  253.4s] retain 0.50: E=60.12 EH=1.73 EU=17.31 Q=68.6
+[  258.7s] retain 0.80: E=59.45 EH=2.02 EU=17.28 Q=68.2
+[  264.8s] retain 0.90: E=58.70 EH=2.27 EU=16.77 Q=67.6
+[  270.0s] retain 0.95: E=58.17 EH=2.40 EU=16.73 Q=67.2
+[  371.0s] retain 1.00: E=58.16 EH=2.53 EU=14.81 Q=61.1
+[  371.1s] retain done
+[  380.0s] frontier high_pra: target 1.643 -> E=61.22 EH=1.64 EU=12.89 Q=61.9
+[  386.8s] frontier high_pra: target 1.944 -> E=60.65 EH=1.94 EU=13.15 Q=62.0
+[  391.7s] frontier high_pra: target 2.245 -> E=59.74 EH=2.25 EU=12.44 Q=61.3
+[  397.5s] frontier high_pra: target 2.546 -> E=58.04 EH=2.55 EU=13.10 Q=61.6
+[  405.0s] frontier high_pra: target 2.847 -> E=55.61 EH=2.85 EU=10.56 Q=60.9
+[  413.7s] frontier high_pra: target 3.147 -> E=52.90 EH=3.15 EU=10.60 Q=60.1
+[  422.2s] frontier high_pra: target 3.448 -> E=49.43 EH=3.45 EU=10.25 Q=59.0
+[  428.9s] frontier high_pra: target 3.749 -> E=44.40 EH=3.75 EU=9.44 Q=57.6
+[  435.1s] frontier high_pra: target 4.050 -> E=24.63 EH=4.05 EU=5.76 Q=58.5
+[  441.8s] frontier urgent: target 12.901 -> E=61.22 EH=1.64 EU=12.93 Q=61.3
+[  446.8s] frontier urgent: target 14.252 -> E=61.20 EH=1.64 EU=14.25 Q=58.5
+[  451.5s] frontier urgent: target 15.603 -> E=61.13 EH=1.64 EU=15.60 Q=57.5
+[  456.8s] frontier urgent: target 16.955 -> E=60.98 EH=1.67 EU=16.96 Q=57.5
+[  461.6s] frontier urgent: target 18.306 -> E=60.69 EH=1.66 EU=18.31 Q=56.9
+[  467.4s] frontier urgent: target 19.657 -> E=60.23 EH=1.73 EU=19.66 Q=56.4
+[  472.0s] frontier urgent: target 21.008 -> E=59.44 EH=1.75 EU=21.01 Q=56.3
+[  477.1s] frontier urgent: target 22.360 -> E=57.83 EH=1.71 EU=22.36 Q=55.8
+[  481.2s] frontier urgent: target 23.711 -> E=50.88 EH=1.43 EU=23.71 Q=58.7
+[  485.8s] frontier quality: target 24.888 -> E=61.22 EH=1.64 EU=12.89 Q=61.9
+[  490.6s] frontier quality: target 25.569 -> E=61.22 EH=1.64 EU=12.92 Q=63.4
+[  495.2s] frontier quality: target 26.251 -> E=61.21 EH=1.64 EU=12.67 Q=64.7
+[  500.3s] frontier quality: target 26.933 -> E=61.18 EH=1.64 EU=12.58 Q=66.1
+[  505.4s] frontier quality: target 27.614 -> E=61.14 EH=1.65 EU=12.72 Q=67.5
+[  510.5s] frontier quality: target 28.296 -> E=61.07 EH=1.65 EU=13.36 Q=68.4
+[  515.5s] frontier quality: target 28.978 -> E=60.93 EH=1.65 EU=13.15 Q=70.7
+[  520.8s] frontier quality: target 29.659 -> E=60.58 EH=1.66 EU=13.90 Q=72.4
+[  526.2s] frontier quality: target 30.341 -> E=58.43 EH=1.62 EU=12.14 Q=76.7
+[  530.1s] inclusion >= 25: E=61.22 EH=1.64 in plan=25
+[  534.1s] inclusion >= 30: E=60.88 EH=1.47 in plan=30
+[  538.1s] inclusion >= 34: E=60.25 EH=1.24 in plan=34
+[  542.5s] inclusion >= 36: E=59.72 EH=1.09 in plan=36
+[  547.0s] inclusion >= 38: E=58.13 EH=1.10 in plan=38
+[  547.0s] frontier done
+[  561.1s] weights base (1.25, 0.75, 0.01, 0.5)   E=58.70 EH=2.27 EU=16.77 Q=67.6
+[  566.6s] weights no quality bonus               E=58.55 EH=2.27 EU=18.97 Q=55.2
+[  571.8s] weights quality bonus 1.0              E=58.42 EH=2.27 EU=16.30 Q=70.4
+[  577.2s] weights urgency bonus 0.25             E=58.73 EH=2.27 EU=14.89 Q=68.5
+[  583.0s] weights urgency bonus 1.5              E=58.21 EH=2.27 EU=18.83 Q=66.1
+[  588.7s] weights no sensitisation bonus         E=58.70 EH=2.27 EU=16.77 Q=67.6
+[  594.4s] weights sensitisation bonus 3.0        E=58.70 EH=2.27 EU=16.77 Q=67.6
+[  599.9s] weights no waiting-time points         E=58.73 EH=2.27 EU=17.40 Q=67.7
+[  599.9s] weights done
+[  599.9s] all done

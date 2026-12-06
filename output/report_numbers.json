@@ -1,0 +1,774 @@
+{
+ "pairs": 200,
+ "arcs": "17,373",
+ "c2": "4,137",
+ "c3": "224,125",
+ "cycles": "228,262",
+ "n_high": 38,
+ "n_urgent": 53,
+ "n_both": 9,
+ "n_O": 103,
+ "n_low": 108,
+ "n_med": 54,
+ "p2": "0.31",
+ "p3": "0.16",
+ "mean_arc_quality": "55",
+ "abo_high": "98",
+ "exp_high": "11",
+ "tier_exp_high": "10",
+ "abo_low": "85",
+ "exp_low": "77",
+ "tier_exp_low": "81",
+ "abo_med": "83",
+ "exp_med": "40",
+ "tier_exp_med": "45",
+ "abo_O": "48",
+ "exp_O": "32",
+ "abo_A": "132",
+ "exp_A": "79",
+ "abo_B": "99",
+ "exp_B": "63",
+ "abo_AB": "199",
+ "exp_AB": "127",
+ "naive_max_cardinality": {
+  "E": "30.1",
+  "EH": "1.77",
+  "EU": "7.1",
+  "Q": "83.8",
+  "planned": 137,
+  "Hplan": 34,
+  "Hviable": 6,
+  "p10": "22",
+  "p90": "38",
+  "cycles": 51,
+  "two": 16,
+  "three": 35,
+  "O": "6.8",
+  "cost_pct": "50.9%",
+  "success": "0.24",
+  "wait": "12.8"
+ },
+ "greedy": {
+  "E": "54.8",
+  "EH": "1.61",
+  "EU": "12.6",
+  "Q": "55.3",
+  "planned": 129,
+  "Hplan": 25,
+  "Hviable": 6,
+  "p10": "46",
+  "p90": "63",
+  "cycles": 55,
+  "two": 36,
+  "three": 19,
+  "O": "14.6",
+  "cost_pct": "10.5%",
+  "success": "0.39",
+  "wait": "13.0"
+ },
+ "efficiency_two_way_only": {
+  "E": "57.4",
+  "EH": "1.74",
+  "EU": "11.9",
+  "Q": "61.8",
+  "planned": 124,
+  "Hplan": 24,
+  "Hviable": 8,
+  "p10": "50",
+  "p90": "64",
+  "cycles": 62,
+  "two": 62,
+  "three": 0,
+  "O": "15.0",
+  "cost_pct": "6.2%",
+  "success": "0.46",
+  "wait": "12.3"
+ },
+ "efficiency": {
+  "E": "61.2",
+  "EH": "1.64",
+  "EU": "12.9",
+  "Q": "61.6",
+  "planned": 134,
+  "Hplan": 25,
+  "Hviable": 6,
+  "p10": "53",
+  "p90": "69",
+  "cycles": 62,
+  "two": 52,
+  "three": 10,
+  "O": "16.2",
+  "cost_pct": "0.0%",
+  "success": "0.45",
+  "wait": "13.0"
+ },
+ "equity": {
+  "E": "58.4",
+  "EH": "1.62",
+  "EU": "12.1",
+  "Q": "76.7",
+  "planned": 132,
+  "Hplan": 25,
+  "Hviable": 6,
+  "p10": "50",
+  "p90": "67",
+  "cycles": 61,
+  "two": 51,
+  "three": 10,
+  "O": "15.7",
+  "cost_pct": "4.6%",
+  "success": "0.43",
+  "wait": "12.8"
+ },
+ "points_cbs": {
+  "E": "60.8",
+  "EH": "1.73",
+  "EU": "13.2",
+  "Q": "58.4",
+  "planned": 133,
+  "Hplan": 25,
+  "Hviable": 6,
+  "p10": "53",
+  "p90": "69",
+  "cycles": 62,
+  "two": 53,
+  "three": 9,
+  "O": "16.1",
+  "cost_pct": "0.8%",
+  "success": "0.44",
+  "wait": "13.6"
+ },
+ "points_optn": {
+  "E": "60.8",
+  "EH": "1.70",
+  "EU": "12.9",
+  "Q": "55.6",
+  "planned": 134,
+  "Hplan": 25,
+  "Hviable": 6,
+  "p10": "53",
+  "p90": "69",
+  "cycles": 62,
+  "two": 52,
+  "three": 10,
+  "O": "16.1",
+  "cost_pct": "0.7%",
+  "success": "0.44",
+  "wait": "13.5"
+ },
+ "points_ours_only": {
+  "E": "60.1",
+  "EH": "1.73",
+  "EU": "17.3",
+  "Q": "68.6",
+  "planned": 133,
+  "Hplan": 25,
+  "Hviable": 6,
+  "p10": "52",
+  "p90": "68",
+  "cycles": 62,
+  "two": 53,
+  "three": 9,
+  "O": "16.0",
+  "cost_pct": "1.8%",
+  "success": "0.44",
+  "wait": "13.7"
+ },
+ "strict_priority": {
+  "E": "23.1",
+  "EH": "4.05",
+  "EU": "10.7",
+  "Q": "56.9",
+  "planned": 121,
+  "Hplan": 38,
+  "Hviable": 19,
+  "p10": "16",
+  "p90": "31",
+  "cycles": 57,
+  "two": 50,
+  "three": 7,
+  "O": "6.7",
+  "cost_pct": "62.3%",
+  "success": "0.19",
+  "wait": "13.4"
+ },
+ "proposed": {
+  "E": "58.7",
+  "EH": "2.27",
+  "EU": "16.8",
+  "Q": "67.6",
+  "planned": 132,
+  "Hplan": 26,
+  "Hviable": 11,
+  "p10": "51",
+  "p90": "67",
+  "cycles": 62,
+  "two": 54,
+  "three": 8,
+  "O": "15.7",
+  "cost_pct": "4.1%",
+  "success": "0.43",
+  "wait": "13.5"
+ },
+ "Estar": "61.2",
+ "IH": "4.05",
+ "IU": "23.7",
+ "IH_volume": "23.7",
+ "IU_volume": "50.2",
+ "eff_share_H": "41%",
+ "eff_share_U": "54%",
+ "theta": "0.62",
+ "theta_pct": "62%",
+ "floorH": "2.27",
+ "floorU": "13.3",
+ "floor_share": "56%",
+ "guardrail": "58.2",
+ "delta_pct": "5%",
+ "retain_pct": "90%",
+ "prop_cost": "2.5",
+ "prop_cost_pct": "4.1%",
+ "prop_gain_H": "38%",
+ "prop_gain_U": "30%",
+ "prop_gain_Q": "5.9",
+ "prop_share_H": "56%",
+ "prop_share_U": "71%",
+ "prop_O_change": "-3.1%",
+ "naive_ratio": "22%",
+ "eff_ratio": "46%",
+ "threeway_gain": "3.8",
+ "greedy_gap_pct": "10.5%",
+ "strict_cost_pct": "62%",
+ "equity_cost": "2.8",
+ "delta_rows": [
+  [
+   "0%",
+   "0.41",
+   "61.2",
+   "1.64",
+   "13.0",
+   "61.4"
+  ],
+  [
+   "1%",
+   "0.48",
+   "60.6",
+   "1.76",
+   "16.1",
+   "66.7"
+  ],
+  [
+   "2%",
+   "0.53",
+   "60.0",
+   "1.94",
+   "16.9",
+   "67.6"
+  ],
+  [
+   "3%",
+   "0.58",
+   "59.4",
+   "2.10",
+   "16.7",
+   "67.1"
+  ],
+  [
+   "5%",
+   "0.62",
+   "58.7",
+   "2.27",
+   "16.8",
+   "67.6"
+  ],
+  [
+   "7.5%",
+   "0.67",
+   "57.9",
+   "2.44",
+   "17.0",
+   "68.1"
+  ],
+  [
+   "10%",
+   "0.71",
+   "57.0",
+   "2.59",
+   "16.5",
+   "68.0"
+  ],
+  [
+   "15%",
+   "0.78",
+   "54.6",
+   "2.86",
+   "17.3",
+   "65.6"
+  ],
+  [
+   "20%",
+   "0.83",
+   "53.2",
+   "3.02",
+   "17.7",
+   "64.5"
+  ]
+ ],
+ "mc_upto": "4.1",
+ "mc_next": "4.8",
+ "mc_beyond": "8.9",
+ "mc_rows": [
+  [
+   "0% to 1%",
+   "5.0"
+  ],
+  [
+   "1% to 2%",
+   "3.5"
+  ],
+  [
+   "2% to 3%",
+   "3.8"
+  ],
+  [
+   "3% to 5%",
+   "3.9"
+  ],
+  [
+   "5% to 7.5%",
+   "4.8"
+  ],
+  [
+   "7.5% to 10%",
+   "6.2"
+  ],
+  [
+   "10% to 15%",
+   "8.9"
+  ],
+  [
+   "15% to 20%",
+   "8.9"
+  ]
+ ],
+ "retain_rows": [
+  [
+   "0",
+   "60.1",
+   "1.73",
+   "17.3",
+   "68.6"
+  ],
+  [
+   "0.5",
+   "60.1",
+   "1.73",
+   "17.3",
+   "68.6"
+  ],
+  [
+   "0.8",
+   "59.5",
+   "2.02",
+   "17.3",
+   "68.2"
+  ],
+  [
+   "0.9",
+   "58.7",
+   "2.27",
+   "16.8",
+   "67.6"
+  ],
+  [
+   "0.95",
+   "58.2",
+   "2.40",
+   "16.7",
+   "67.2"
+  ],
+  [
+   "1",
+   "58.2",
+   "2.53",
+   "14.8",
+   "61.1"
+  ]
+ ],
+ "weights_rows": [
+  [
+   "base (1.25, 0.75, 0.01, 0.5)",
+   "58.7",
+   "2.27",
+   "16.8",
+   "67.6"
+  ],
+  [
+   "no quality bonus",
+   "58.5",
+   "2.27",
+   "19.0",
+   "55.2"
+  ],
+  [
+   "quality bonus 1.0",
+   "58.4",
+   "2.27",
+   "16.3",
+   "70.4"
+  ],
+  [
+   "urgency bonus 0.25",
+   "58.7",
+   "2.27",
+   "14.9",
+   "68.5"
+  ],
+  [
+   "urgency bonus 1.5",
+   "58.2",
+   "2.27",
+   "18.8",
+   "66.1"
+  ],
+  [
+   "no sensitisation bonus",
+   "58.7",
+   "2.27",
+   "16.8",
+   "67.6"
+  ],
+  [
+   "sensitisation bonus 3.0",
+   "58.7",
+   "2.27",
+   "16.8",
+   "67.6"
+  ],
+  [
+   "no waiting-time points",
+   "58.7",
+   "2.27",
+   "17.4",
+   "67.7"
+  ]
+ ],
+ "urgent_frontier_EU": "21.0",
+ "urgent_frontier_cost": "1.8",
+ "quality_frontier_Q": "72.4",
+ "quality_frontier_cost": "0.64",
+ "high_frontier_rows": [
+  [
+   "1.64",
+   "61.2",
+   "12.9"
+  ],
+  [
+   "1.94",
+   "60.7",
+   "13.2"
+  ],
+  [
+   "2.25",
+   "59.7",
+   "12.4"
+  ],
+  [
+   "2.55",
+   "58.0",
+   "13.1"
+  ],
+  [
+   "2.85",
+   "55.6",
+   "10.6"
+  ],
+  [
+   "3.15",
+   "52.9",
+   "10.6"
+  ],
+  [
+   "3.45",
+   "49.4",
+   "10.3"
+  ],
+  [
+   "3.75",
+   "44.4",
+   "9.4"
+  ],
+  [
+   "4.05",
+   "24.6",
+   "5.8"
+  ]
+ ],
+ "high_frontier_375": "44.4",
+ "inclusion_rows": [
+  [
+   25,
+   "61.2",
+   "1.64",
+   6
+  ],
+  [
+   30,
+   "60.9",
+   "1.47",
+   6
+  ],
+  [
+   34,
+   "60.2",
+   "1.24",
+   5
+  ],
+  [
+   36,
+   "59.7",
+   "1.09",
+   3
+  ],
+  [
+   38,
+   "58.1",
+   "1.10",
+   3
+  ]
+ ],
+ "incl_all_EH": "1.10",
+ "incl_all_E": "58.1",
+ "incl_all_viable": 3,
+ "tier": {
+  "Estar": "65.3",
+  "IH": "3.35",
+  "theta": "0.57",
+  "rows": [
+   [
+    "naive_max_cardinality",
+    "34.0",
+    "1.61",
+    "8.6",
+    "83.8"
+   ],
+   [
+    "greedy",
+    "62.0",
+    "1.32",
+    "11.0",
+    "55.7"
+   ],
+   [
+    "efficiency_two_way_only",
+    "60.5",
+    "1.35",
+    "14.7",
+    "76.5"
+   ],
+   [
+    "efficiency",
+    "65.3",
+    "1.26",
+    "16.0",
+    "73.0"
+   ],
+   [
+    "equity",
+    "64.5",
+    "1.36",
+    "13.0",
+    "77.8"
+   ],
+   [
+    "points_cbs",
+    "65.3",
+    "1.31",
+    "14.3",
+    "57.8"
+   ],
+   [
+    "points_optn",
+    "64.9",
+    "1.34",
+    "15.0",
+    "54.9"
+   ],
+   [
+    "points_ours_only",
+    "65.3",
+    "1.31",
+    "19.9",
+    "71.4"
+   ],
+   [
+    "strict_priority",
+    "30.3",
+    "3.35",
+    "16.3",
+    "64.8"
+   ],
+   [
+    "proposed",
+    "63.5",
+    "1.73",
+    "19.8",
+    "71.2"
+   ]
+  ],
+  "cost_pct": "2.9%",
+  "gain_H": "37%",
+  "gain_U": "24%",
+  "dQ": "-1.9",
+  "eff_EH": "1.26",
+  "prop_EH": "1.73",
+  "strict_E": "30.3",
+  "cbs_EH": "1.31"
+ },
+ "groups_rows": [
+  [
+   "High-PRA = cPRA >= 90 | efficiency",
+   "61.2",
+   "0.29",
+   "12.9",
+   "61.6"
+  ],
+  [
+   "High-PRA = cPRA >= 90 | proposed",
+   "58.2",
+   "0.56",
+   "17.3",
+   "67.0"
+  ],
+  [
+   "urgent = score 5 only | efficiency",
+   "61.2",
+   "1.64",
+   "4.6",
+   "61.6"
+  ],
+  [
+   "urgent = score 5 only | proposed",
+   "58.6",
+   "2.26",
+   "7.1",
+   "68.3"
+  ]
+ ],
+ "g90_gain": "90%",
+ "g90_eff": "0.29",
+ "g90_prop": "0.56",
+ "u5_gain": "54%",
+ "u5_eff": "4.6",
+ "u5_prop": "7.1",
+ "sub": {
+  "n": 12,
+  "cost_min": "3.6%",
+  "cost_max": "4.8%",
+  "cost_mean": "4.2%",
+  "gh_min": "26%",
+  "gh_max": "54%",
+  "gh_mean": "38%",
+  "gu_min": "17%",
+  "gu_max": "39%",
+  "gu_mean": "31%"
+ },
+ "runs": {
+  "n": 200,
+  "efficiency_run1_tx": "61.3",
+  "efficiency_run1_high_pra": "1.6",
+  "efficiency_run1_urgent": "12.9",
+  "efficiency_run2_tx": "19.2",
+  "efficiency_run2_high_pra": "1.8",
+  "efficiency_run2_urgent": "5.1",
+  "efficiency_total_tx": "80.5",
+  "efficiency_total_high_pra": "3.4",
+  "efficiency_total_urgent": "18.0",
+  "proposed_run1_tx": "58.9",
+  "proposed_run1_high_pra": "2.2",
+  "proposed_run1_urgent": "16.8",
+  "proposed_run2_tx": "19.8",
+  "proposed_run2_high_pra": "1.8",
+  "proposed_run2_urgent": "5.4",
+  "proposed_total_tx": "78.6",
+  "proposed_total_high_pra": "4.0",
+  "proposed_total_urgent": "22.2",
+  "perfect_info_tx": "135.4",
+  "perfect_info_high_pra": "28.5",
+  "perfect_info_urgent": "32.2",
+  "diff": "-1.8",
+  "diff_se": "0.6",
+  "cost_pct": "2.3%",
+  "gain_H": "18%",
+  "gain_U": "24%",
+  "se_eff": "0.4",
+  "se_prop": "0.4",
+  "pi_ratio": "2.2"
+ },
+ "robust_rows": [
+  [
+   "Base case (crossmatch chance = 1 - cPRA/100)",
+   "4.1%",
+   "38%",
+   "30%",
+   "+5.9"
+  ],
+  [
+   "Tier crossmatch rates (95%, 55%, 10%)",
+   "2.9%",
+   "37%",
+   "24%",
+   "-1.9"
+  ],
+  [
+   "Highly sensitized = cPRA of 90 or more",
+   "4.9%",
+   "90%",
+   "34%",
+   "+5.4"
+  ],
+  [
+   "Urgent = score 5 only",
+   "4.2%",
+   "37%",
+   "54%",
+   "+6.7"
+  ],
+  [
+   "12 random pools of 150 pairs (range)",
+   "3.6 to 4.8%",
+   "26 to 54%",
+   "17 to 39%",
+   "+4.5 to +10.3"
+  ],
+  [
+   "Two match runs with re-matching (200 simulated worlds)",
+   "2.3%",
+   "18%",
+   "24%",
+   "n/a"
+  ]
+ ],
+ "pw_Q_eff": "61.0",
+ "pw_Q_prop": "70.7",
+ "pw_Q_gain": "9.8",
+ "O_share_pool": "52%",
+ "O_share_eff": "26.5%",
+ "O_share_prop": "26.8%",
+ "sub_dq_min": "+4.5",
+ "sub_dq_max": "+10.3",
+ "cost_all_min": "2.3%",
+ "cost_all_max": "4.9%",
+ "cbs_common_cycles": 18,
+ "cbs_cycles": 62,
+ "cbs_common_patients": 130,
+ "cbs_patients": 133,
+ "n_neither": 118,
+ "neither_eff": "47.4",
+ "neither_prop": "40.4",
+ "neither_loss": "7.0",
+ "neither_loss_pct": "15%",
+ "prop_extra_H": "0.63",
+ "prop_extra_U": "3.9",
+ "dollars_one_run": "$210,000",
+ "dollars_two_runs": "$150,000"
+}

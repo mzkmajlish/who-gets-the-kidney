@@ -1,0 +1,72 @@
+[    1.2s] pool: 200 pairs, 17,373 arcs, 4,137 two-way + 224,125 three-way cycles
+[   18.5s] [tier] reference optima: E*=65.335  I_H=3.351  I_U=25.741
+[   71.1s] [tier] naive_max_cardinality    E= 34.01 EH= 1.61 EU= 8.62 Q= 83.8 planned=137 sim[26,42]
+[   71.1s] [tier] greedy                   E= 62.05 EH= 1.32 EU=10.98 Q= 55.7 planned=132 sim[54,70]
+[   71.1s] [tier] efficiency_two_way_only  E= 60.53 EH= 1.35 EU=14.74 Q= 76.5 planned=124 sim[54,68]
+[   71.1s] [tier] efficiency               E= 65.34 EH= 1.26 EU=15.95 Q= 73.0 planned=135 sim[57,74]
+[   71.1s] [tier] equity                   E= 64.49 EH= 1.36 EU=13.01 Q= 77.8 planned=132 sim[56,73]
+[   71.1s] [tier] points_cbs               E= 65.33 EH= 1.31 EU=14.28 Q= 57.8 planned=134 sim[57,74]
+[   71.1s] [tier] points_optn              E= 64.90 EH= 1.34 EU=15.04 Q= 54.9 planned=133 sim[57,73]
+[   71.1s] [tier] points_ours_only         E= 65.33 EH= 1.31 EU=19.94 Q= 71.4 planned=134 sim[57,74]
+[   71.1s] [tier] strict_priority          E= 30.29 EH= 3.35 EU=16.33 Q= 64.8 planned=123 sim[23,38]
+[   71.1s] [tier] proposed                 E= 63.47 EH= 1.73 EU=19.77 Q= 71.2 planned=134 sim[55,72]
+[   71.1s] [tier] proposed theta*=0.5715 floors H=1.723 U=13.239
+[   71.1s] tier done
+[   96.5s] groups High-PRA = cPRA >= 90: eff EH=0.29 EU=12.90 | proposed E=58.23 EH=0.56 EU=17.31 theta=0.674
+[  121.4s] groups urgent = score 5 only: eff EH=1.64 EU=4.57 | proposed E=58.63 EH=2.26 EU=7.06 theta=0.619
+[  121.4s] groups done
+[  127.9s] subpool 0: E*=43.83 eff EH=1.39 -> prop E=41.78 EH=1.84 EU 10.45->13.87 theta=0.623
+[  136.2s] subpool 1: E*=47.34 eff EH=1.44 -> prop E=45.54 EH=1.94 EU 10.98->13.73 theta=0.677
+[  143.5s] subpool 2: E*=45.99 eff EH=1.19 -> prop E=44.13 EH=1.60 EU 9.88->13.57 theta=0.601
+[  151.9s] subpool 3: E*=46.84 eff EH=1.16 -> prop E=44.58 EH=1.56 EU 10.63->14.45 theta=0.628
+[  161.1s] subpool 4: E*=46.79 eff EH=1.41 -> prop E=44.89 EH=1.80 EU 12.09->15.48 theta=0.586
+[  168.4s] subpool 5: E*=42.65 eff EH=1.23 -> prop E=40.95 EH=1.70 EU 8.95->12.15 theta=0.605
+[  177.6s] subpool 6: E*=41.71 eff EH=1.55 -> prop E=40.05 EH=1.95 EU 8.22->11.39 theta=0.654
+[  185.6s] subpool 7: E*=47.26 eff EH=1.19 -> prop E=45.57 EH=1.69 EU 8.96->11.83 theta=0.661
+[  201.3s] subpool 8: E*=55.00 eff EH=1.26 -> prop E=52.81 EH=1.82 EU 11.60->13.58 theta=0.594
+[  210.8s] subpool 9: E*=45.55 eff EH=1.28 -> prop E=43.52 EH=1.74 EU 10.83->13.85 theta=0.586
+[  220.4s] subpool 10: E*=46.15 eff EH=1.20 -> prop E=44.05 EH=1.75 EU 9.15->11.76 theta=0.608
+[  228.2s] subpool 11: E*=48.54 eff EH=0.88 -> prop E=46.36 EH=1.36 EU 9.27->11.96 theta=0.616
+[  228.2s] subpools done
+[  249.9s] world 0: eff 60+15 (H 2) | prop 47+21 (H 1) | perfect info 137
+[  255.6s] world 1: eff 54+28 (H 3) | prop 53+15 (H 3) | perfect info 132
+[  260.0s] world 2: eff 63+24 (H 3) | prop 61+17 (H 1) | perfect info 136
+[  264.1s] world 3: eff 60+18 (H 3) | prop 59+20 (H 4) | perfect info 135
+[  268.4s] world 4: eff 61+13 (H 1) | prop 61+18 (H 4) | perfect info 135
+[  273.1s] world 5: eff 54+19 (H 4) | prop 56+25 (H 6) | perfect info 136
+[  278.3s] world 6: eff 58+29 (H 4) | prop 60+12 (H 1) | perfect info 133
+[  282.4s] world 7: eff 69+21 (H 7) | prop 62+28 (H 4) | perfect info 134
+[  287.5s] world 8: eff 56+22 (H 3) | prop 57+17 (H 6) | perfect info 136
+[  291.2s] world 9: eff 54+14 (H 0) | prop 60+14 (H 3) | perfect info 135
+[  297.9s] world 10: eff 56+26 (H 5) | prop 56+16 (H 3) | perfect info 137
+[  303.5s] world 11: eff 62+12 (H 2) | prop 61+17 (H 5) | perfect info 137
+[  307.8s] world 12: eff 55+17 (H 2) | prop 65+19 (H 4) | perfect info 136
+[  312.2s] world 13: eff 59+12 (H 1) | prop 64+18 (H 4) | perfect info 134
+[  315.8s] world 14: eff 73+11 (H 5) | prop 63+17 (H 3) | perfect info 136
+[  320.8s] world 15: eff 63+25 (H 4) | prop 56+22 (H 3) | perfect info 136
+[  325.7s] world 16: eff 65+15 (H 5) | prop 58+15 (H 4) | perfect info 135
+[  331.0s] world 17: eff 60+17 (H 3) | prop 57+25 (H 2) | perfect info 136
+[  336.9s] world 18: eff 61+22 (H 5) | prop 67+25 (H 8) | perfect info 136
+[  340.1s] world 19: eff 65+21 (H 5) | prop 65+25 (H 4) | perfect info 137
+[  344.7s] world 20: eff 62+17 (H 6) | prop 55+23 (H 1) | perfect info 135
+[  347.6s] world 21: eff 56+26 (H 3) | prop 66+22 (H 6) | perfect info 133
+[  352.1s] world 22: eff 57+25 (H 5) | prop 55+21 (H 2) | perfect info 136
+[  356.6s] world 23: eff 55+20 (H 1) | prop 57+8 (H 2) | perfect info 136
+[  359.0s] world 24: eff 54+16 (H 2) | prop 77+11 (H 8) | perfect info 137
+[  363.0s] world 25: eff 52+35 (H 8) | prop 58+23 (H 6) | perfect info 135
+[  366.3s] world 26: eff 65+19 (H 2) | prop 58+26 (H 6) | perfect info 136
+[  369.4s] world 27: eff 59+22 (H 4) | prop 60+17 (H 7) | perfect info 135
+[  373.0s] world 28: eff 55+21 (H 4) | prop 61+17 (H 4) | perfect info 136
+[  376.4s] world 29: eff 55+22 (H 1) | prop 66+10 (H 2) | perfect info 136
+[  379.8s] world 30: eff 61+16 (H 4) | prop 61+18 (H 3) | perfect info 134
+[  385.1s] world 31: eff 59+15 (H 0) | prop 50+30 (H 5) | perfect info 136
+[  390.4s] world 32: eff 56+26 (H 4) | prop 53+17 (H 3) | perfect info 137
+[  394.8s] world 33: eff 63+24 (H 7) | prop 62+24 (H 6) | perfect info 135
+[  397.9s] world 34: eff 60+17 (H 3) | prop 67+10 (H 3) | perfect info 137
+[  402.1s] world 35: eff 61+20 (H 3) | prop 64+24 (H 5) | perfect info 133
+[  405.6s] world 36: eff 66+8 (H 1) | prop 66+18 (H 4) | perfect info 135
+[  410.9s] world 37: eff 61+27 (H 4) | prop 58+29 (H 8) | perfect info 137
+[  413.7s] world 38: eff 72+20 (H 3) | prop 67+15 (H 4) | perfect info 135
+[  417.3s] world 39: eff 54+22 (H 2) | prop 64+15 (H 4) | perfect info 135
+[  417.3s] rounds done
+[  417.3s] all done
